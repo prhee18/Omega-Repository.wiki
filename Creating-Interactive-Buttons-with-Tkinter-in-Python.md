@@ -67,6 +67,7 @@ def on_button_click(self):
         self.section_submit_button.grid(row=9, column=0, padx=10, pady=10, columnspan=2)
 
 Then, we create a function for the section selection submit button to move to the next page. This function also creates the "new page" by deleting all the buttons from the previous section and adds in checkboxes for the user to select:
+
 def on_section_submit(self):
         # Get the selected section
         selected_section = self.selected_section.get()
