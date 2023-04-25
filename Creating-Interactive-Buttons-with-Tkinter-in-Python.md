@@ -6,6 +6,9 @@ from tkinter import messagebox
 from PIL import Image, ImageTk
 
 Now, let's create a function called on_button_click that will be called when a button is clicked. In this example, the function will display a map and create a new frame for radio buttons:
+
+***
+
 def on_button_click(self):  
         
         # Show the map in the container frame
@@ -67,6 +70,8 @@ def on_button_click(self):
         self.section_submit_button.grid(row=9, column=0, padx=10, pady=10, columnspan=2)
 
 Then, we create a function for the section selection submit button to move to the next page. This function also creates the "new page" by deleting all the buttons from the previous section and adds in checkboxes for the user to select:
+
+***
 
 def on_section_submit(self):
         # Get the selected section
